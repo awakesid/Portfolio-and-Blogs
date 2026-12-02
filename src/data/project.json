@@ -33,7 +33,7 @@
   {
     "title": "esp-csi,",
     "description": "A simple CSI based human movement detection using ESP32.",
-    "link": "",
+    "link": "/esp-csi.pdf",
     "image": "/.netlify/images?url=/projects/csi-banner.png"
   
   },
