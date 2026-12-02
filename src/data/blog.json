@@ -1,4 +1,12 @@
 [
+{
+    "title": "Deskbot - First Iteration, More to come,",
+    "description": "Learn about MIDI file and extract tone to play on buzzer.",
+    "link": "/blog/deskbot",
+    "date": "dec 3, 2026",
+    "image": "/.netlify/images?url=/blogs/desk.png"
+  
+  },
   {
     "title": "Buzz-midi: extract tone from MIDI file to play on buzzer,",
     "description": "Learn about MIDI file and extract tone to play on buzzer.",
