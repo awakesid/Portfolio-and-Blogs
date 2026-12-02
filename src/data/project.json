@@ -1,4 +1,11 @@
 [
+{
+    "title": "MARS,",
+    "description": "Multi Agent Robot System for Warehouse Automation.",
+    "link": "https://github.com/awakesid/MARS---Multi-agent-Robot-for-Warehouse-Automation",
+    "image": "/.netlify/images?url=/projects/mars.gif"
+  
+  },
   {
     "title": "micromouse,",
     "description": "A line following maze solving robot(LOCUS winner 2024 & 25, 5th IIT tech fest 2025).",
